@@ -1,0 +1,6 @@
+{
+  "name": "2026 월드컵 승부예측단",
+  "description": "대한민국 vs 체코 2026 월드컵 경기를 예측하는 6학년 2반의 승부예측 현황판 및 채점 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
